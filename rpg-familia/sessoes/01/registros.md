@@ -20,9 +20,9 @@ Primeira aventura concluída com sucesso
 
 ### **Estado dos personagens após o descanso longo**
 
-**Targa Ryan**
+# **Targa Ryan**
 
-# **17/17**
+**17/17**
 
 Pontos de vida
 
@@ -32,9 +32,9 @@ Sopro disponível
 
 &#x20;Nível 1&#x20;
 
-**Scarlet**
+# **Scarlet**
 
-# **10/10**
+**10/10**
 
 Pontos de vida
 
@@ -44,9 +44,9 @@ Fragmento Lunar
 
 &#x20;Nível 1&#x20;
 
-**Yongbook**
+# **Yongbook**
 
-# **12/12**
+**12/12**
 
 Pontos de vida
 
