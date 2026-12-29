@@ -58,6 +58,19 @@ Agilidade disponível
 
 Os 18 PO encontrados ainda não foram distribuídos. Todos permanecem no nível 1 e recuperam seus recursos após a noite na estalagem.
 
+# **Resumão**
+Os aventureiros encontraram a raposa Pip pedindo ajuda na estrada, ele tinha sido atacado por goblins. Os goblins roubaram sua mochila, que tinha sanduíche, uma pedra e algumas coisas que esqueci.
+Os goblins tinham um bilhete escrito: "Interceptem o mensageiro.
+
+Tragam o fragmento à velha torre antes do próximo anoitecer.
+
+Não abram a carta do prefeito.
+
+A Lua Negra recompensará seus servos."
+O  bilhete era assinado por "M.".
+Depois dos aventureiros salvarem Pip, ele os levou para Vale Luar, onde foram recebidos como heróis na taverna.
+Tiveram um descanso longo.
+
 ### **Momentos memoráveis da sessão**
 
 - Yongbook acertando um crítico em seu primeiro disparo.
