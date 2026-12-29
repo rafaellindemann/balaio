@@ -54,7 +54,7 @@ Furtividade +6 • Prestidigitação +6 • Percepção +4 • Acrobacia +4 • 
 
 ## Inventário
 
-2 adagas, arco curto, 18 flechas (anote novos gastos: ____), armadura de couro, ferramentas de
+2 adagas, arco curto, 20 flechas (anote novos gastos: ____), armadura de couro, ferramentas de
 ladrão, mochila, cantil, 3 rações, 10 PO; 1 poção de cura.
 
 **Poção de cura:** 2d4+2 PV [ ] usada. Ouro atual: ______ PO.
