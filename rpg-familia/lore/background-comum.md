@@ -28,6 +28,9 @@ Agora livres, começam a desenvolver uma amizade fundamentada na experiência qu
 
 Essas questões ficam propositalmente sem resposta, disponíveis para futuras revelações durante a campanha.
 
+### **Objetivos**
+Como não lembram muita coisa, não tem muitos abjetivos além de ganhar dinheiro ou recursos para sobreviver. Se for viver bem, melhor. Aceitam contratos mediante pagamento.
+
 **Eles compartilham uma fuga, um passado perdido e uma amizade que está apenas começando.**
 
 Respeitar essa premissa nas próximas construções narrativas, sem inventar passados definitivos ou presumir que já eram amigos antes do castelo.
