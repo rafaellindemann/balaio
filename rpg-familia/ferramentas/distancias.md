@@ -5,7 +5,7 @@ Considerando a escala padrão de RPG que estamos utilizando no nosso tabuleiro, 
 | 1            | 1,5        | 5        |
 | 2            | 3          | 10       |
 | 3            | 4,5        | 15       |
-| **4**        | 6          | 20       |
+| **4**        | **6**      | **20**   |
 | 5            | 7,5        | 25       |
 | **6**        | **9**      | **30**   |
 | 7            | 10,5       | 35       |
